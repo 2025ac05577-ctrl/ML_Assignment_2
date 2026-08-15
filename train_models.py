@@ -17,9 +17,12 @@ BASE = Path(__file__).resolve().parent
 MODEL_DIR = BASE / "model"
 MODEL_DIR.mkdir(exist_ok=True)
 
+# Load the Breast Cancer Wisconsin dataset
 data = load_breast_cancer(as_frame=True)
 X, y = data.data, data.target
 
+
+# Create a stratified 80/20 train-test split
 X_train, X_test, y_train, y_test = train_test_split(
     X, y, test_size=0.20, random_state=42, stratify=y
 )
@@ -39,6 +42,7 @@ models = {
 }
 
 rows = []
+# Train each classifier and calculate the required evaluation metrics
 for name, model in models.items():
     model.fit(X_train, y_train)
     pred = model.predict(X_test)

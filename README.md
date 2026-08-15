@@ -13,7 +13,7 @@ Target column: `diagnosis`
 - `benign` = 1
 
 ## 3. GitHub Repository Link
-`https://github.com/2025ac05577-ctrl/ML_Assignment_2`
+https://github.com/2025ac05577-ctrl/ML_Assignment_2
 
 ## 4. Models Used
 1. Logistic Regression
@@ -42,11 +42,11 @@ Target column: `diagnosis`
 
 | ML Model Name | Observation |
 |---|---|
-| Logistic Regression | Accuracy=0.9825, AUC=0.9954, Precision=0.9861, Recall=0.9861, F1=0.9861, MCC=0.9623. Strong linear baseline with feature scaling. |
-| Decision Tree | Accuracy=0.9035, AUC=0.9373, Precision=0.9420, Recall=0.9028, F1=0.9220, MCC=0.7969. Captures non-linear relationships; performance depends on tree depth and split structure. |
-| kNN | Accuracy=0.9737, AUC=0.9884, Precision=0.9600, Recall=1.0000, F1=0.9796, MCC=0.9442. Distance-based model; scaling is important for reliable performance. |
-| Naive Bayes | Accuracy=0.9386, AUC=0.9878, Precision=0.9452, Recall=0.9583, F1=0.9517, MCC=0.8676. Simple probabilistic classifier with useful performance under its Gaussian conditional-independence assumption. |
-| Random Forest (Ensemble) | Accuracy=0.9474, AUC=0.9937, Precision=0.9583, Recall=0.9583, F1=0.9583, MCC=0.8869. Combines many decision trees and provides robust non-linear classification. |
+| Logistic Regression | Achieved the highest overall performance, with the best Accuracy (0.9825), AUC (0.9954), Precision (0.9861), F1 Score (0.9861), and MCC (0.9623). |
+| Decision Tree | Achieved the lowest overall performance among the five models, with an accuracy of 0.9035 and F1 Score of 0.9220. The model was able to capture non-linear relationships but was less effective than the other models on this dataset. |
+| kNN | Achieved an accuracy of 0.9737 and the highest recall of 1.0000. The use of feature scaling is important because kNN relies on distances between observations. |
+| Naive Bayes | Achieved an accuracy of 0.9386 and F1 Score of 0.9517. Its performance was reasonable despite the simplifying Gaussian conditional-independence assumption. |
+| Random Forest (Ensemble) | Achieved an accuracy of 0.9474 and AUC of 0.9937. Although it performed well on AUC, its F1 Score was lower than Logistic Regression and kNN for this experiment. |
 
 ### Overall Winner
 **Logistic Regression**
@@ -62,7 +62,7 @@ The application provides:
 - Classification report
 - Prediction preview
 
-Live app: `<YOUR_STREAMLIT_APP_URL>`
+Live app: https://mlassignment2-jmfau6yhkkxhxnuxzr7qvc.streamlit.app/
 
 ## 8. Repository Structure
 ```text
@@ -93,7 +93,7 @@ streamlit run app.py
 ## 10. Deployment
 The Streamlit application is deployed using Streamlit Community Cloud.
 
-**Live Application:** `<YOUR_STREAMLIT_APP_URL>`
+**Live Application:** https://mlassignment2-jmfau6yhkkxhxnuxzr7qvc.streamlit.app/
 
 ## 11. Conclusion
 
